@@ -3,7 +3,7 @@ setlocal ENABLEDELAYEDEXPANSION
 
 REM === CONFIG ===
 set "BRANCH=main"
-set "REPO_DIR=G:\Projects\Sales Analyzer"
+set "REPO_DIR=%CD%"
 
 echo [INFO] Launching from "%REPO_DIR%"
 
