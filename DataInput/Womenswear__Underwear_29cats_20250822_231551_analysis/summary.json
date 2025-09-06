@@ -1,0 +1,55 @@
+{
+  "n_listings": 452,
+  "price_median": 169.0,
+  "price_p25": 147.7425,
+  "price_p75": 238.2425,
+  "units_30d_total": 1807820.0,
+  "gmv_30d_total": 307204863.88,
+  "weights_used": {
+    "gmv": 0.45,
+    "units": 0.25,
+    "competition": 0.2,
+    "saturation": 0.1
+  },
+  "category_detected": "womenswear",
+  "keywords_filter": "กางเกงยีนส์ทรงบอยนักศึกษา,กางเกงยีนส์,กางเกงเอวสูง",
+  "filtered_keywords": [
+    "กางเกงยีนส์ทรงบอยนักศึกษา",
+    "กางเกงยีนส์",
+    "กางเกงเอวสูง"
+  ],
+  "main_categories": {
+    "Jeans": 251,
+    "Trousers": 74,
+    "Womenswear": 57,
+    "Shorts": 45,
+    "Culottes": 7,
+    "Leggings": 7,
+    "Costumes": 2,
+    "Couples' Clothing Sets": 2,
+    "Skirts": 2,
+    "Knitwear": 1,
+    "Overalls": 1,
+    "Sets": 1,
+    "Suits": 1,
+    "Blouses": 1
+  },
+  "sub_categories": {
+    "Jeans": 251,
+    "Trousers": 74,
+    "Underwear": 57,
+    "Shorts": 45,
+    "Culottes": 7,
+    "Leggings": 7,
+    "Accessories": 2,
+    "Couples' Clothing Sets": 2,
+    "Skirts": 2,
+    "Knitwear": 1,
+    "Overalls": 1,
+    "Sets": 1,
+    "Suits": 1,
+    "Shirts": 1
+  },
+  "avg_keywords": 0.0,
+  "avg_hashtags": 0.0
+}
